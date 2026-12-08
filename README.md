@@ -1,4 +1,5 @@
 # MicroLend
+<<<<<<< HEAD
 ## Microfinance Rural Lending Management System
 
 ### 1. Project Overview
@@ -145,3 +146,6 @@ Detailed documentation is available in the `docs/` folder:
 ### 22. Author / Project Information
 **Microfinance Rural Lending Management System**
 Semester Project Submission - Version 1.0
+=======
+A Full-Stack Microfinance and Rural Lending Management System built with Spring Boot, React, and PostgreSQL.
+>>>>>>> d815624cc461814cd4b4066ab00b52cc50bf5eaf
