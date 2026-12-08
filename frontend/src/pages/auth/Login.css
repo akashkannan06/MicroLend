@@ -1,0 +1,602 @@
+:root {
+  --navy-dark: #07152b;
+  --navy-light: #0b254a;
+  --teal-accent: #00d68f;
+  --primary-blue: #093b8e;
+  --primary-blue-hover: #072a6a;
+  --light-bg: #f4f6fa;
+  --text-dark: #1e293b;
+  --text-gray: #64748b;
+  --border-color: #e2e8f0;
+}
+
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+.login-layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--light-bg);
+}
+
+.login-main {
+  display: flex;
+  flex: 1;
+  width: 100%;
+}
+
+/* ==================================================
+   LEFT PANEL (Branding & Features)
+   ================================================== */
+.login-left-panel {
+  flex: 1;
+  background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy-light) 100%);
+  color: white;
+  display: flex;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  padding: 2.5rem 2rem;
+}
+
+.left-panel-content {
+  max-width: 650px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  z-index: 2;
+}
+
+/* 6. LEFT PANEL VERTICAL ALIGNMENT (Tighter spacing) */
+.brand-logo-container {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.brand-icon {
+  background: rgba(255,255,255,0.1);
+  padding: 0.5rem;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.brand-text-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.brand-name {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin: 0 0 0.1rem 0;
+  letter-spacing: -0.5px;
+  line-height: 1;
+}
+
+.brand-subtitle {
+  font-size: 0.85rem;
+  margin: 0;
+  color: #94a3b8;
+  line-height: 1.2;
+}
+
+.branding-message {
+  margin-bottom: 1.5rem;
+}
+
+.branding-message h2 {
+  font-size: 2.75rem;
+  font-weight: 700;
+  line-height: 1.15;
+  margin: 0 0 1rem 0;
+  letter-spacing: -1px;
+}
+
+.accent-text {
+  color: var(--teal-accent);
+}
+
+.branding-description {
+  font-size: 1.1rem;
+  color: #cbd5e1;
+  line-height: 1.5;
+  max-width: 90%;
+  margin: 0;
+}
+
+/* 7. FOUR FEATURE BLOCKS (Equal-width grid) */
+.features-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+  align-items: flex-start;
+}
+
+.feature-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  align-items: flex-start;
+}
+
+.feature-icon {
+  color: var(--teal-accent);
+  margin-bottom: 0.25rem;
+}
+
+.feature-item h4 {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: white;
+  line-height: 1.2;
+}
+
+.feature-item p {
+  margin: 0;
+  font-size: 0.8rem;
+  color: #94a3b8;
+  line-height: 1.4;
+}
+
+/* 5. RURAL IMAGE SECURITY BADGE */
+.visual-container {
+  position: relative;
+  margin-top: auto;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  width: 100%;
+}
+
+.rural-visual-img {
+  width: 100%;
+  height: 220px;
+  display: block;
+  object-fit: cover;
+  border-radius: 16px;
+  opacity: 0.95;
+}
+
+/* Compact, smaller, bottom-left */
+.security-badge {
+  position: absolute;
+  bottom: 1rem;
+  left: 1rem;
+  background: rgba(7, 21, 43, 0.90);
+  backdrop-filter: blur(8px);
+  padding: 0.5rem 0.75rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  border-radius: 8px;
+  max-width: 60%;
+}
+
+.badge-icon {
+  color: var(--teal-accent);
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+  margin-top: 2px;
+}
+
+.security-badge p {
+  margin: 0;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: white;
+  line-height: 1.25;
+}
+
+/* ==================================================
+   RIGHT PANEL (Login Form)
+   ================================================== */
+.login-right-panel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  background-color: var(--light-bg);
+}
+
+.language-selector {
+  position: absolute;
+  top: 1.5rem;
+  right: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: white;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-dark);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  border: 1px solid var(--border-color);
+  cursor: pointer;
+  z-index: 10;
+}
+
+.login-card-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+/* 9. LOGIN CARD (Compact and Balanced) */
+.login-card {
+  width: 100%;
+  max-width: 440px;
+  background: white;
+  border-radius: 24px;
+  padding: 2.5rem 3rem;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.04);
+  box-sizing: border-box !important;
+}
+
+.login-card-header {
+  text-align: center;
+  margin-bottom: 1.5rem; /* Tighter gap */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card-logo {
+  width: 56px;
+  height: 56px;
+  background: #f1f5f9;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1rem auto;
+}
+
+.login-card-header h2 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin: 0 0 0.5rem 0;
+  text-align: center;
+}
+
+.login-card-header p {
+  font-size: 0.95rem;
+  color: var(--text-gray);
+  margin: 0;
+  text-align: center;
+  line-height: 1.4;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  width: 100%;
+  box-sizing: border-box !important;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  width: 100%;
+  box-sizing: border-box !important;
+}
+
+.form-group label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+/* 1 & 2. INPUT WITH ICONS - FIXED ALIGNMENT */
+.input-with-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  box-sizing: border-box !important;
+}
+
+.input-icon {
+  position: absolute;
+  left: 1.25rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #64748b; /* 4. Clear but subtle contrast */
+  pointer-events: none;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* 10. INPUT WIDTH + BOX SIZING (Strictly enforced paddings) */
+.input-with-icon input {
+  width: 100%;
+  box-sizing: border-box !important;
+  padding-top: 0.85rem;
+  padding-bottom: 0.85rem;
+  padding-right: 1rem;
+  padding-left: 3.25rem !important; /* Explicitly forces text to start AFTER the icon */
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  font-size: 0.95rem;
+  color: var(--text-dark);
+  transition: all 0.2s ease;
+  outline: none;
+  font-family: inherit;
+  background-color: transparent;
+}
+
+.input-with-icon input:focus {
+  border-color: var(--primary-blue);
+  box-shadow: 0 0 0 3px rgba(9, 59, 142, 0.1);
+}
+
+.input-with-icon input::placeholder {
+  color: #94a3b8;
+}
+
+.error-input {
+  border-color: #ef4444 !important;
+  background-color: #fef2f2 !important;
+}
+
+/* Password eye icon layout */
+.password-input-wrapper {
+  position: relative;
+}
+
+.password-input-wrapper input {
+  padding-right: 3.25rem !important; /* Space for eye icon on the right */
+}
+
+.password-toggle-btn {
+  position: absolute;
+  right: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: #64748b;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem; /* Larger clickable area */
+  z-index: 5;
+}
+
+.password-toggle-btn:hover {
+  color: var(--text-dark);
+}
+
+/* Remember me / Forgot Password */
+.form-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.9rem;
+  width: 100%;
+  margin-top: 0.25rem;
+  box-sizing: border-box !important;
+}
+
+.remember-me {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text-dark);
+  cursor: pointer;
+  margin: 0;
+}
+
+.remember-me input {
+  margin: 0;
+  padding: 0;
+  width: 1rem;
+  height: 1rem;
+  accent-color: var(--primary-blue);
+  cursor: pointer;
+}
+
+.forgot-password {
+  color: var(--primary-blue);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.forgot-password:hover {
+  text-decoration: underline;
+}
+
+/* Sign In Button */
+.btn-submit {
+  width: 100%;
+  box-sizing: border-box !important;
+  background-color: var(--primary-blue);
+  color: white !important;
+  border: none;
+  border-radius: 8px;
+  padding: 0.85rem 1rem;
+  font-size: 1rem;
+  font-weight: 600;
+  margin-top: 0.5rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  transition: background-color 0.2s;
+}
+
+.btn-submit:hover:not(:disabled) {
+  background-color: var(--primary-blue-hover);
+}
+
+.btn-submit:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.spinner {
+  width: 1.25rem;
+  height: 1.25rem;
+  border: 2px solid rgba(255,255,255,0.3);
+  border-radius: 50%;
+  border-top-color: white;
+  animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Secure Access Section */
+.secure-access-note {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 1.25rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border-color);
+  color: var(--text-gray);
+  font-size: 0.85rem;
+  font-weight: 500;
+  width: 100%;
+  box-sizing: border-box !important;
+}
+
+.secure-icon {
+  color: var(--teal-accent);
+}
+
+.login-footer {
+  margin-top: 1.5rem;
+  text-align: center;
+  color: var(--text-gray);
+  font-size: 0.85rem;
+}
+
+.error-message {
+  background-color: #fef2f2;
+  color: #ef4444;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-left: 3px solid #ef4444;
+  width: 100%;
+  box-sizing: border-box !important;
+}
+
+/* ==================================================
+   8. BOTTOM TRUST STRIP
+   ================================================== */
+.trust-strip {
+  background-color: white;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  padding: 1.5rem 3rem;
+  border-top: 1px solid var(--border-color);
+  box-sizing: border-box !important;
+  width: 100%;
+  align-items: flex-start; /* Ensures top alignment of all rows */
+}
+
+.trust-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.trust-icon-container {
+  width: 48px;
+  height: 48px;
+  background-color: #f1f5f9;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary-blue);
+  flex-shrink: 0;
+}
+
+.trust-icon-container.success-icon {
+  background-color: #ecfdf5;
+  color: var(--teal-accent);
+}
+
+.trust-icon-container.purple-icon {
+  background-color: #f5f3ff;
+  color: #8b5cf6;
+}
+
+.trust-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.trust-text h4 {
+  margin: 0 0 0.25rem 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-dark);
+  line-height: 1.2;
+}
+
+.trust-text p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--text-gray);
+  line-height: 1.4;
+}
+
+/* ==================================================
+   RESPONSIVE DESIGN
+   ================================================== */
+@media (max-width: 1200px) {
+  .login-left-panel {
+    display: none;
+  }
+  
+  .trust-strip {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .trust-strip {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  .login-card {
+    padding: 2rem 1.5rem;
+  }
+}

@@ -1,0 +1,13 @@
+/* Reuses most styles from LoanApplicationList, just slightly customized for loans */
+.loan-list-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  width: 100%;
+}
+
+.status-badge.loan-active { background-color: #dcfce7; color: #15803d; }
+.status-badge.loan-pending_disbursement { background-color: #fef08a; color: #a16207; }
+.status-badge.loan-closed { background-color: #f1f5f9; color: #64748b; }
+.status-badge.loan-foreclosed { background-color: #f87171; color: #7f1d1d; }
+.status-badge.loan-written_off { background-color: #1e293b; color: #f8fafc; }

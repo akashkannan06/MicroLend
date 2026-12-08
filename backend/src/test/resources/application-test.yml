@@ -1,0 +1,34 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+    driverClassName: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+    hibernate:
+      ddl-auto: update
+  flyway:
+    enabled: false
+
+app:
+  holidays:
+    - 2026-01-26
+    - 2026-08-15
+    - 2026-10-02
+    - 2026-12-25
+  foreclosure:
+    charge-pct: 2.0
+    threshold-months: 6
+
+jwt:
+  secret: defaultSecretKeyThatIsAtLeast512BitsLongSoThatItCanBeUsedWithHS512AlgorithmSecurelyInDevelopmentOnly
+  expiration: 3600000
+  refresh-token:
+    expiration: 86400000
+
+encryption:
+  pan:
+    secret: testsecretkeythatisatleast32byteslong
+
+

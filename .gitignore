@@ -1,0 +1,64 @@
+# Java / Maven
+backend/target/
+**/target/
+**/build/
+*.class
+*.jar
+*.war
+*.ear
+
+# Node / React
+frontend/node_modules/
+**/node_modules/
+frontend/dist/
+**/dist/
+**/dist-ssr/
+
+# Environment / Secrets / Private Keys
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.crt
+id_rsa*
+id_ed25519*
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# Python
+scripts/venv/
+backend/docs_env/
+__pycache__/
+*.pyc
+
+# Test / coverage generated files
+coverage/
+.nyc_output/
+
+# Local database files
+*.db
+*.sqlite
+*.sqlite3

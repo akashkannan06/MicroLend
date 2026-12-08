@@ -1,0 +1,74 @@
+.npa-recovery-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 1rem 0;
+}
+
+.delinquency-profile {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.delinquency-card {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.delinquency-card .label {
+  font-size: 0.875rem;
+  color: #64748b;
+  font-weight: 500;
+}
+
+.delinquency-card .value {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.delinquency-card.high-risk .value {
+  color: #b91c1c;
+}
+
+.delinquency-card.warning .value {
+  color: #c2410c;
+}
+
+.npa-actions-bar {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding: 1rem;
+  background-color: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  align-items: center;
+}
+
+.section-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 0.5rem;
+  margin-top: 1rem;
+}
+
+.list-section {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.status-badge.status-pending { background-color: #fef08a; color: #854d0e; }
+.status-badge.status-approved { background-color: #bbf7d0; color: #166534; }
+.status-badge.status-rejected { background-color: #fecaca; color: #991b1b; }
+.status-badge.status-completed { background-color: #bfdbfe; color: #1e40af; }
+.status-badge.status-failed { background-color: #fca5a5; color: #7f1d1d; }

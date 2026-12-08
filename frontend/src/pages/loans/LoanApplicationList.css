@@ -1,0 +1,54 @@
+.app-list-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  width: 100%;
+}
+
+.filter-bar {
+  display: flex;
+  gap: 1rem;
+  background: white;
+  padding: 1rem;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.filter-bar select {
+  padding: 0.6rem 1rem;
+  border: 1px solid #cbd5e1;
+  border-radius: var(--radius-md);
+  font-size: 0.95rem;
+  color: var(--color-text);
+  outline: none;
+  background-color: white;
+  min-width: 200px;
+}
+
+.filter-bar select:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(10, 37, 64, 0.1);
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.status-draft { background-color: #f1f5f9; color: #64748b; }
+.status-submitted { background-color: #e0f2fe; color: #0284c7; }
+.status-under_review { background-color: #fef08a; color: #a16207; }
+.status-approved { background-color: #dcfce7; color: #15803d; }
+.status-rejected { background-color: #fee2e2; color: #b91c1c; }
+.status-disbursed { background-color: #dbeafe; color: #1d4ed8; }
+
+.amt-cell {
+  font-weight: 600;
+  text-align: right;
+}

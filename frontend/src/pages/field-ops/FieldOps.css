@@ -1,0 +1,138 @@
+/* Field Ops Styling */
+
+.field-ops-dashboard {
+    padding: 24px;
+    animation: fadeIn 0.4s ease-out;
+}
+
+.view-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.view-header h2 {
+    margin: 0;
+    color: #1e293b;
+    font-size: 1.5rem;
+}
+
+.subtitle {
+    color: #64748b;
+    margin-top: 0;
+    margin-bottom: 24px;
+}
+
+/* Kanban Adjustments */
+.kanban-board-container {
+    margin-top: 16px;
+}
+
+.header-scheduled { background: #3b82f6; }
+.header-missed { background: #ef4444; }
+.header-cancelled { background: #64748b; }
+
+.visit-card {
+    border-left: 4px solid #cbd5e1;
+}
+
+.visit-card:hover {
+    border-left-color: #3b82f6;
+}
+
+.visit-date {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #475569;
+}
+
+.purpose-badge {
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.purpose-collection { background: #dcfce7; color: #166534; }
+.purpose-kyc_verification { background: #e0e7ff; color: #3730a3; }
+.purpose-group_meeting { background: #fef3c7; color: #92400e; }
+.purpose-audit { background: #fee2e2; color: #991b1b; }
+.purpose-delinquency_followup { background: #ffedd5; color: #9a3412; }
+
+.detail-line {
+    margin: 0 0 4px;
+    font-size: 0.85rem;
+    color: #475569;
+}
+
+.visit-notes {
+    margin-top: 12px;
+    font-size: 0.85rem;
+    font-style: italic;
+    color: #64748b;
+    background: #f8fafc;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #e2e8f0;
+}
+
+.card-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.btn-sm {
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s;
+    flex: 1;
+}
+
+.btn-success { background: #10b981; color: white; }
+.btn-success:hover { background: #059669; }
+
+.btn-danger { background: #ef4444; color: white; }
+.btn-danger:hover { background: #dc2626; }
+
+/* Modal specific */
+.create-visit-modal {
+    max-width: 700px;
+}
+
+.form-row {
+    display: flex;
+    gap: 16px;
+}
+
+.form-row > .form-group {
+    flex: 1;
+}
+
+.modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    padding-top: 16px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.btn-cancel {
+    background: transparent;
+    border: 1px solid #cbd5e1;
+    color: #475569;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-cancel:hover {
+    background: #f1f5f9;
+}
